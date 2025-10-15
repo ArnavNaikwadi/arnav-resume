@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Arnav Naikwadi — Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#94a3b8; --accent:#7c3aed; --glass: rgba(255,255,255,0.04);
+      --maxw:900px;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial; background:linear-gradient(180deg,#071028 0%, #071b2f 60%); display:flex; align-items:center; justify-content:center; padding:2rem; color:#e6eef8;
+    }
+    .wrap{width:100%; max-width:var(--maxw)}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:14px; padding:28px; box-shadow: 0 6px 30px rgba(2,6,23,0.6); display:grid; grid-template-columns: 260px 1fr; gap:24px}
+    header{display:flex; gap:16px; align-items:center}
+    .avatar{width:86px;height:86px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#0ea5a9);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:28px}
+    h1{font-size:1.6rem;margin:0}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    .left{padding:4px}
+    .section{margin-bottom:16px}
+    .muted{color:var(--muted);font-size:0.92rem}
+    .skill-badge{display:inline-block;background:var(--glass);padding:6px 8px;border-radius:999px;margin:6px 6px 0 0;font-weight:600;font-size:0.85rem}
+    .contact-list{list-style:none;padding:0;margin:8px 0 0}
+    .contact-list li{margin:8px 0;color:var(--muted);font-size:0.92rem}
+    .right h2{margin:0 0 10px 0}
+    .job{margin-bottom:12px}
+    .job h3{margin:0;font-size:1rem}
+    .job .meta{color:var(--muted);font-size:0.9rem}
+    .edu, .projects{display:grid;gap:8px}
+    .actions{display:flex;gap:8px;margin-top:8px}
+    .btn{background:linear-gradient(90deg,var(--accent),#0ea5a9);border:none;padding:10px 12px;border-radius:8px;color:white;font-weight:700;cursor:pointer;text-decoration:none}
+    .ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:9px 12px;border-radius:8px;color:var(--muted);font-weight:600}
+    @media (max-width:760px){
+      .card{grid-template-columns:1fr;}
+      .avatar{width:72px;height:72px}
+    }
+    /* Print-friendly */
+    @media print{
+      body{background:white;color:black}
+      .card{box-shadow:none;background:transparent}
+      .btn, .ghost{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="article">
+      <aside class="left">
+        <header>
+          <div class="avatar">AN</div>
+          <div>
+            <h1>Arnav Naikwadi</h1>
+            <p class="lead">Full‑stack developer • Systems & embedded enthusiast</p>
+          </div>
+        </header>
+
+        <div class="section">
+          <h3 class="muted">Contact</h3>
+          <ul class="contact-list">
+            <li>📧 <a href="mailto:arnav@example.com" style="color:inherit;text-decoration:none">arnav@example.com</a></li>
+            <li>🔗 <a href="https://github.com/arnav" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">github.com/arnav</a></li>
+            <li>🌐 <a href="https://arnav.dev" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">arnav.dev</a></li>
+            <li>📍 Pune, India</li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h3 class="muted">Skills</h3>
+          <div class="skill-badge">C / Embedded</div>
+          <div class="skill-badge">JavaScript</div>
+          <div class="skill-badge">React</div>
+          <div class="skill-badge">Node.js</div>
+          <div class="skill-badge">Linux</div>
+          <div class="skill-badge">Git</div>
+        </div>
+
+        <div class="section">
+          <h3 class="muted">Tools</h3>
+          <div class="muted">VSCode · Chrome DevTools · Docker · KiCad · Figma</div>
+        </div>
+
+        <div class="section">
+          <h3 class="muted">Languages</h3>
+          <div class="muted">English (fluent) · Hindi (native)</div>
+        </div>
+
+        <div class="section actions">
+          <a class="btn" href="#download" id="downloadBtn">Download PDF</a>
+          <a class="ghost" href="#contact">Hire</a>
+        </div>
+      </aside>
+
+      <main class="right">
+        <section class="profile section">
+          <h2>Profile</h2>
+          <p class="muted">I build efficient, maintainable web apps and embedded tools. Comfortable across the full stack — from microcontrollers to production React apps. I focus on clean code, measurable outcomes, and simple UX.</p>
+        </section>
+
+        <section class="experience section">
+          <h2>Experience</h2>
+
+          <div class="job">
+            <h3>Software Engineer — Bankist (example)</h3>
+            <div class="meta">Jun 2024 — Present · Remote</div>
+            <p class="muted">Worked on frontend components, performance tuning, and integrating Chart.js visualizations for user accounts.</p>
+          </div>
+
+          <div class="job">
+            <h3>Embedded Intern — IoT Labs</h3>
+            <div class="meta">Jan 2023 — May 2024</div>
+            <p class="muted">Implemented sensor drivers in C, optimized power usage and helped bring up a BLE communication stack.</p>
+          </div>
+        </section>
+
+        <section class="projects section">
+          <h2>Projects</h2>
+          <div>
+            <strong>Bankist clone</strong> — Personal finance web app with transaction visualizations and authentication. <span class="muted">(React, Chart.js)</span>
+          </div>
+          <div style="margin-top:8px">
+            <strong>Shopkeeper App</strong> — Inventory + khata system prototype. <span class="muted">(Node, Express, SQLite)</span>
+          </div>
+        </section>
+
+        <section class="edu section">
+          <h2>Education</h2>
+          <div>
+            <strong>B.E. — Computer Engineering</strong> · College Name · 2020 — 2024
+          </div>
+        </section>
+
+        <section class="section" id="contact">
+          <h2>Open to</h2>
+          <p class="muted">Full‑time roles in embedded systems or full‑stack web engineering. Available to interview remotely.</p>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    // Download as printable PDF via print() (user can save as PDF)
+    document.getElementById('downloadBtn').addEventListener('click', function(e){
+      e.preventDefault(); window.print();
+    });
+  </script>
+</body>
+</html>
